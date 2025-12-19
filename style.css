@@ -1,0 +1,257 @@
+ *{
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body{
+        background-color:rgb(99, 129, 141);
+        overflow-x: hidden;
+        background-color: rgb(207, 223, 230);
+        font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+      }
+      .navbar{
+        position: sticky;
+        top: 0;
+        z-index: 1000;
+        box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+      }
+      .navbar-brand i{
+        color: rgb(37, 99, 235)
+      }
+      .hero{
+        background-color: #ffffff;
+        border-radius: 15px;
+        box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+        margin-top: 20px;
+      }
+      .hero h1{
+        font-size: 3rem;
+        font-weight: 600;
+        color: #2c3e50;
+      }
+      .input-group{
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        justify-content: center;
+        max-width: 600px;
+        margin: 0 auto;
+      }
+      .input-style{
+        display: flex;
+        align-items: center;
+        background-color: #ffffff;
+        border: 2px solid #e3e6f0;
+        border-radius: 25px;
+        padding: 5px 15px;
+        flex: 1;
+        transition: all 0.3s;
+      }
+      .input-style:focus-within {
+        border-color: #2563eb;
+        box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+      }
+      .input-style input{
+        width: 100%;
+        padding: 10px 15px;
+        outline: none;
+        border: none;
+        font-size: 16px;
+      }
+      .search-btn button{
+        padding: 12px 25px;
+        border-radius: 25px;
+        background-color: #2563eb;
+        color: white;
+        border: none;
+        font-weight: 500;
+        font-size: 16px;
+        transition: all 0.3s;
+        white-space: nowrap;
+      }
+      .search-btn button:hover {
+        background-color: #1d4ed8;
+        transform: translateY(-2px);
+      }
+      .temp-icon i{
+        font-size: 55px;
+        color: gold;
+      }
+      .temp-content{
+        display: flex;
+        align-items: center;
+        gap: 20px;
+      }
+      .temp-degree{
+        line-height: 1.2;
+      }
+      .temp-degree h1{
+        font-size: 60px;
+        font-weight: 300;
+        color: #1e293b;
+      }
+      .temp-degree .weather-conditon{
+        color: #64748b;
+        font-weight: 500;
+        font-size: 20px;
+        letter-spacing: 0.5px;
+      }
+      .hero2 .container{
+        background-color: #ffffff;
+        border-radius: 15px;
+        box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+        border: none;
+      }
+      .temperatur-card{
+        background-color: #f8fafc;
+        margin-top: 20px;
+        border-radius: 15px;
+        padding: 25px 20px;
+        border: 1px solid #e2e8f0;
+        transition: all 0.3s;
+        height: 100%;
+      }
+      .temperatur-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+        border-color: #2563eb;
+      }
+      .temperatur-card i{
+        color: #2563eb;
+        margin-bottom: 15px;
+        display: inline-block;
+      }
+      .temperatur-card span{
+        color: #64748b;
+        font-weight: 500;
+        font-size: 14px;
+      }
+      .temperatur-card h3{
+        font-size: 32px;
+        font-weight: 600;
+        color: #1e293b;
+        margin-top: 10px;
+      }
+      .days-card{
+        background-color: #f8fafc;
+        border-radius: 15px;
+        padding: 20px 15px;
+        border: 1px solid #e2e8f0;
+        transition: all 0.3s;
+        height: 100%;
+      }
+      .days-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+      }
+      .days-card h3{
+        font-size: 18px;
+        font-weight: 600;
+        color: #334155;
+        margin-bottom: 15px;
+      }
+      .days-card i{
+        color: #2563eb;
+        font-size: 40px;
+        margin-bottom: 15px;
+        display: block;
+      }
+      .show-temp h5{
+        color: #1e293b;
+        font-weight: 600;
+      }
+      .show-temp span{
+        color: #64748b;
+        align-self: flex-end;
+      }
+      .footer{
+        background-color: #ffffff;
+        box-shadow: 0px -4px 15px rgba(0,0,0,0.05);
+        border-top: 1px solid #eaeaea;
+        margin-top: 60px;
+        padding: 40px 0 20px;
+      }
+      .bi-brightness-high{
+        color: #f59e0b;
+      }
+      .bi-cloud-drizzle{
+        color: #60a5fa;
+      }
+      .spinner-center {
+        min-height: 300px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+      }
+      .spinner-border {
+        width: 3rem;
+        height: 3rem;
+        border-width: 0.2em;
+      }
+      .error-message {
+        background-color: #fee2e2;
+        color: #dc2626;
+        padding: 15px;
+        border-radius: 8px;
+        margin: 20px auto;
+        max-width: 600px;
+        text-align: center;
+        border: 1px solid #fecaca;
+        display: none;
+      }
+      .nav-link {
+        color: #4b5563 !important;
+        font-weight: 500;
+        transition: color 0.3s;
+      }
+      .nav-link:hover, .nav-link.active {
+        color: #2563eb !important;
+      }
+      .unit-toggle {
+        display: flex;
+        gap: 5px;
+        margin-left: 20px;
+      }
+      .unit-btn {
+        background: none;
+        border: 1px solid #d1d5db;
+        padding: 5px 15px;
+        border-radius: 20px;
+        font-size: 14px;
+        cursor: pointer;
+        transition: all 0.3s;
+      }
+      .unit-btn.active {
+        background-color: #2563eb;
+        color: white;
+        border-color: #2563eb;
+      }
+      .current-time {
+        font-size: 14px;
+        color: #6b7280;
+        margin-top: 5px;
+      }
+      @media (max-width: 768px) {
+        .hero h1 {
+          font-size: 2rem;
+        }
+        .input-group {
+          flex-direction: column;
+        }
+        .input-style, .search-btn button {
+          width: 100%;
+        }
+        .temp-degree h1 {
+          font-size: 48px;
+        }
+        .hero2-container {
+          flex-direction: column;
+          text-align: center;
+          gap: 20px;
+        }
+        .temp-content {
+          justify-content: center;
+        }
+      }

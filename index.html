@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Weather Application</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-lg bg-body-tertiary">
+      <div class="container">
+        <a class="navbar-brand fs-3 fw-medium d-flex gap-2 align-items-center" href="#"><i class="bi bi-clouds fs-1"></i> WeatherNow</a>
+        
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="#">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">About</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">Forecast</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">Maps</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <main class="main">
+      <div class="error-message" id="errorMessage"></div>
+      
+      <section class="container">
+        <div class="row">
+          <div class="col-12 hero mt-2">
+            <div class="hero d-flex flex-column py-5 align-items-center justify-content-center">
+              <h1>Your Weather, Right Now</h1>
+              <p class="mt-2">Get accurate weather forecasts for any city worldwide</p>
+              <div class="input-group mt-4">
+                <div class="input-style">
+                  <i class="bi fs-4 bi-geo-alt"></i>
+                  <input type="search" id="search-input" placeholder="Search for a city">
+                </div>
+                <div class="search-btn">
+                  <button class="bg-primary" id="searchBtn"><i class="bi bi-search"></i> &nbsp;Search</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="hero2">
+        <div class="container mt-5 p-5 mb-5">
+          <div class="row">
+            <div class="hero2-container d-flex justify-content-between align-items-center px-5">
+              <div class="temp-content">
+                <div class="temp-icon" id="weatherIcon">
+                  <i class="bi bi-brightness-high"></i>
+                </div>
+                <div class="temp-degree">
+                  <h1 id="currentTemp">24°C</h1>
+                  <span class="weather-conditon" id="weatherCondition">Sunny</span>
+                </div>
+              </div>
+              <div class="location-content">
+                <h4><i class="bi fs-4 bi-geo-alt"></i> <span id="location">San Francisco, CA</span></h4>
+                <p class="text-center" id="currentDate">Monday, December 16, 2024</p>
+                <p class="text-center current-time" id="currentTime">10:30 AM</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="hero3 mt-3">
+        <div class="container">
+          <h2>Current Weather Details</h2>
+          <div class="row">
+            <div class="col-md-4 col-sm-6 mb-4">
+              <div class="temperatur-card py-4 ps-4">
+                <i class="fs-5 bi bi-thermometer-low"></i>
+                <span class="fs-6 text-uppercase">Temperature</span>
+                <h3 class="fs-3" id="tempValue">24°C</h3>
+              </div>
+            </div>
+            <div class="col-md-4 col-sm-6 mb-4">
+              <div class="temperatur-card py-4 ps-4">
+                <i class="fs-5 bi bi-thermometer-low"></i>
+                <span class="fs-6 text-uppercase">FEELS LIKE</span>
+                <h3 class="fs-3" id="feelsLike">22°C</h3>
+              </div>
+            </div>
+            <div class="col-md-4 col-sm-6 mb-4">
+              <div class="temperatur-card py-4 ps-4">
+                <i class="fs-5 bi bi-droplet"></i>
+                <span class="fs-6 text-uppercase">HUMIDITY</span>
+                <h3 class="fs-3" id="humidity">65%</h3>
+              </div>
+            </div>
+            <div class="col-md-4 col-sm-6 mb-4">
+              <div class="temperatur-card py-4 ps-4">
+                <i class="fs-5 bi me-1 bi-wind"></i>
+                <span class="fs-6 text-uppercase">WIND SPEED</span>
+                <h3 class="fs-3" id="windSpeed">24 km/h</h3>
+              </div>
+            </div>
+            <div class="col-md-4 col-sm-6 mb-4">
+              <div class="temperatur-card py-4 ps-4">
+                <i class="me-1 fs-5 bi bi-eye"></i>
+                <span class="fs-6 text-uppercase">VISIBILITY</span>
+                <h3 class="fs-3" id="visibility">10 km</h3>
+              </div>
+            </div>
+            <div class="col-md-4 col-sm-6 mb-4">
+              <div class="temperatur-card py-4 ps-4">
+                <i class="me-1 fs-5 bi bi-speedometer"></i>
+                <span class="fs-6 text-uppercase">PRESSURE</span>
+                <h3 class="fs-3" id="pressure">1013 mb</h3>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="hero3 mt-5">
+        <div class="container">
+          <h2 class="my-4">5-Day Forecast</h2>
+          <div class="row" id="forecastContainer">
+           
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="footer-content">
+        <div class="row w-100">
+          <div class="col-md-10">
+            <a class="navbar-brand fs-3 fw-medium d-flex gap-2 align-items-center mb-3" href="#"><i class="bi bi-clouds fs-1"></i> WeatherNow</a>
+            <p>Your trusted source for accurate weather forecasts and real-time updates. Stay prepared, stay informed.</p>
+          </div>
+          <div class="col-md-2">
+            <div class="social-icon mt-5 d-flex gap-3">
+              <i class="fs-4 bi bi-twitter"></i>
+              <i class="fs-4 bi bi-facebook"></i>
+              <i class="fs-4 bi bi-instagram"></i>
+              <i class="fs-4 bi bi-linkedin"></i>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="copy-right mt-4">
+        <div class="row">
+          <div class="col-12">
+            <p class="text-center fs-6">© 2024 WeatherNow. All rights reserved. | Data provided by <a href="https://www.weatherapi.com/" target="_blank">WeatherAPI.com</a></p>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+<script src="./app.js"></script>
+  </body>
+</html>
